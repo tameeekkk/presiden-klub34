@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Presiden Klub</title>
+<meta name="description" content="Game simulasi presiden klub sepak bola berbahasa Indonesia. Pilih klub dari seluruh dunia, lalu atur keuangan, direksi, transfer, sponsor, stadion, dan kompetisi.">
+<meta property="og:title" content="Presiden Klub">
+<meta property="og:description" content="Game simulasi presiden klub sepak bola berbahasa Indonesia. Pilih klub dari seluruh dunia, lalu atur keuangan, direksi, transfer, sponsor, stadion, dan kompetisi.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Presiden Klub">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-visual">
+<meta name="theme-color" content="#050d1f">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9a8"/><stop offset=".5" stop-color="#e9b43c"/><stop offset="1" stop-color="#a87414"/></linearGradient></svg>
+<div id="app">
+ <div id="full"></div>
+ <div id="game" hidden><aside id="side" aria-label="Menu utama"></aside><header id="top"></header><main id="main"></main></div>
+ <div id="dayb"></div><div id="modal"></div><div id="toast"></div>
+ <div id="load" class="full" style="z-index:80;background:radial-gradient(circle at 50% 40%,#12305f,#050d1f 65%);display:grid;place-items:center;text-align:center"><div><h1 style="font-size:2.6rem">PRESIDEN <span class="gold">KLUB</span></h1><p id="ldt" class="mut" style="margin:.5rem">Memuat permainan</p><div class="bar" style="width:16rem;margin:auto"><i id="ldb" style="width:4%"></i></div></div></div>
+ <div id="rot" class="full rg" hidden role="alertdialog" aria-labelledby="rott"><div class="rgi"><div class="rgl"><h1>PRESIDEN <span class="gold">KLUB</span></h1></div><svg class="rgp" viewBox="0 0 160 160" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 62A56 56 0 0 1 118 40M130 98a56 56 0 0 1-88 22" stroke="#f0c24b" stroke-width="3" opacity=".55"/><path d="M118 26v15h-15M42 134v-15h15" stroke="#f0c24b" stroke-width="3" opacity=".55"/><g class="rgd"><rect x="56" y="36" width="48" height="88" rx="9" fill="#0a1a38" stroke="#f0c24b" stroke-width="3.5"/><rect x="62" y="46" width="36" height="66" rx="3" fill="#1d4f96"/><path d="M62 79h36" stroke="#fff" stroke-width="1.5" opacity=".7"/><circle cx="80" cy="79" r="8" stroke="#fff" stroke-width="1.5" opacity=".7"/><path d="M76 118h8" stroke="#f0c24b" stroke-width="3"/></g></svg><h2 id="rott">PUTAR PERANGKAT ANDA</h2><p>Game ini dirancang untuk dimainkan dalam mode lanskap. Silakan putar HP Anda ke posisi horizontal untuk melanjutkan.</p><div class="rgs"><i></i><span id="rots" role="status">MENUNGGU ORIENTASI LAYAR...</span></div><button type="button" class="btn" data-a="rotF">Coba putar otomatis</button><p id="rotm" class="sm mut"></p></div></div>
+ <div id="pick"></div>
+</div>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

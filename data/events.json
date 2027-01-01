@@ -1,0 +1,17 @@
+{"v":1,"updated":"2027-01-01","note":"Kejadian klub lain. w = peluang relatif, fx = perubahan pada data klub.","events":[
+{"id":"sponsor","g":"Bisnis","w":5,"sc":"press","t":"{c} gandeng {b} sebagai mitra baru","b":"Kontrak bernilai {v} menambah kekuatan keuangan {c}.","bal":0.05},
+{"id":"merch","g":"Bisnis","w":4,"sc":"crowd","t":"{c} perluas bisnis merchandise","b":"Gerai baru dan kontrak senilai {v} diresmikan. Basis penggemar ikut tumbuh.","bal":0.02,"fan":0.02},
+{"id":"saham","g":"Bisnis","w":2,"sc":"city","t":"{c} jual sebagian saham","b":"Penjualan saham menghasilkan {v} untuk kas klub.","bal":0.12},
+{"id":"akuisisi","g":"Bisnis","w":1,"sc":"city","t":"{c} diakuisisi konsorsium baru","b":"Pemilik baru menyuntikkan {v} dan berjanji membawa klub naik kelas.","bal":0.35,"rep":1.2,"pr":1},
+{"id":"naming","g":"Bisnis","w":2,"sc":"stadium","t":"Kandang {c} kini bernama {s}","b":"Hak penamaan stadion dijual senilai {v}. Nama historis tetap {h}.","bal":0.04,"nm":1},
+{"id":"presiden","g":"Organisasi","w":2.5,"sc":"office","t":"{p} jadi presiden baru {c}","b":"Anggota klub menyerahkan kepemimpinan kepada {p}, dikenal sebagai {y}.","pr":1},
+{"id":"direksi","g":"Organisasi","w":3,"sc":"board","t":"{c} rombak jajaran direksi","b":"Pergantian direksi dilakukan setelah evaluasi internal.","rep":0.1},
+{"id":"konflik","g":"Organisasi","w":2,"sc":"board","t":"Konflik manajemen mengguncang {c}","b":"Perbedaan pendapat soal anggaran membuat hubungan di kantor klub memanas.","rep":-0.4},
+{"id":"investor","g":"Organisasi","w":2,"sc":"city","t":"Investor baru masuk ke {c}","b":"Suntikan {v} memberi ruang bernapas bagi keuangan klub.","bal":0.15},
+{"id":"stadion","g":"Bisnis","w":2,"sc":"stadium","t":"{c} perbesar kapasitas stadion","b":"Kapasitas {s} kini {k} penonton.","bal":-0.08,"cap":0.08},
+{"id":"sponsorPutus","g":"Krisis","w":2,"sc":"press","t":"{b} putus kontrak dengan {c}","b":"Klub kehilangan pemasukan {v}.","bal":-0.05,"rep":-0.3},
+{"id":"protes","g":"Krisis","w":2.5,"sc":"crowd","t":"Suporter {c} berunjuk rasa","b":"Posisi {n} di klasemen memicu kemarahan di {s}.","fan":-0.015,"bad":1},
+{"id":"krisisStadion","g":"Krisis","w":1,"sc":"stadium","t":"Sebagian tribun {s} ditutup","b":"Inspeksi keselamatan menemukan kerusakan. {c} harus mengeluarkan {v} untuk perbaikan.","bal":-0.06,"cap":-0.05},
+{"id":"strategi","g":"Dunia","w":2,"sc":"office","t":"{c} ubah strategi klub","b":"Arah baru klub: {y}. Dampaknya akan terlihat di bursa dan neraca keuangan.","st":1},
+{"id":"akademi","g":"Dunia","w":2,"sc":"pitch","t":"Akademi {c} buka kelompok baru","b":"Investasi {v} ditujukan untuk pemain muda.","bal":-0.03,"ac":1}
+]}

@@ -1,0 +1,15 @@
+{"v":1,"updated":"2027-01-01","note":"Harga dasar dalam juta-an mata uang permainan per unit tunggal. w = pangsa permintaan.","products":[
+{"id":"home","n":"Jersey kandang","ic":"shirt","p":85,"c":31,"w":0.27,"d":18,"g":"j"},
+{"id":"away","n":"Jersey tandang","ic":"shirt","p":85,"c":31,"w":0.15,"d":18,"g":"j"},
+{"id":"third","n":"Jersey ketiga","ic":"shirt","p":82,"c":31,"w":0.07,"d":18,"g":"j"},
+{"id":"gk","n":"Jersey kiper","ic":"shirt","p":80,"c":31,"w":0.04,"d":18,"g":"j"},
+{"id":"jacket","n":"Jaket","ic":"shirt","p":95,"c":39,"w":0.07,"d":16,"g":"a"},
+{"id":"hoodie","n":"Hoodie","ic":"shirt","p":65,"c":25,"w":0.08,"d":14,"g":"a"},
+{"id":"scarf","n":"Syal","ic":"flag","p":22,"c":6.5,"w":0.08,"d":9,"g":"x"},
+{"id":"cap","n":"Topi","ic":"hard-hat","p":24,"c":7.5,"w":0.05,"d":9,"g":"x"},
+{"id":"mug","n":"Mug","ic":"coffee","p":14,"c":4.5,"w":0.04,"d":8,"g":"x"},
+{"id":"bag","n":"Tas","ic":"shopping-bag","p":38,"c":14,"w":0.04,"d":12,"g":"x"},
+{"id":"acc","n":"Aksesori","ic":"key-round","p":12,"c":3.5,"w":0.05,"d":8,"g":"x"},
+{"id":"special","n":"Koleksi edisi khusus","ic":"sparkles","p":120,"c":46,"w":0.03,"d":20,"g":"s"},
+{"id":"trophy","n":"Merchandise perayaan trofi","ic":"trophy","p":45,"c":15,"w":0.06,"d":10,"g":"t"}
+],"concepts":[{"id":0,"n":"Klasik","d":"Garis sederhana dan warna utama klub","ic":"landmark","old":1.12,"new":0.95},{"id":1,"n":"Modern","d":"Potongan tegas dan grafis berani","ic":"zap","old":0.93,"new":1.12},{"id":2,"n":"Retro","d":"Terinspirasi jersey masa lalu","ic":"history","old":1.08,"new":1.04},{"id":3,"n":"Motif kota","d":"Mengangkat ikon kota klub","ic":"map-pin","old":1.05,"new":1.05}]}
