@@ -1,0 +1,258 @@
+{
+"v": 1,
+"updated": "2027-01-02",
+"note": "st v: diperiksa untuk 2026/27, u: sumber lama atau umum, s: aturan simulasi. Kewarganegaraan dipakai sebagai penanda homegrown karena riwayat pembinaan tiap pemain belum tersedia.",
+"eu": [
+"at",
+"be",
+"bg",
+"hr",
+"cy",
+"cz",
+"dk",
+"ee",
+"fi",
+"fr",
+"de",
+"gr",
+"hu",
+"ie",
+"it",
+"lv",
+"lt",
+"lu",
+"mt",
+"nl",
+"pl",
+"pt",
+"ro",
+"sk",
+"si",
+"es",
+"se",
+"no",
+"is",
+"ch",
+"li"
+],
+"rules": {
+"id.1": {
+"sq": 11,
+"xi": 7,
+"st": "v",
+"t": "Maksimal 11 pemain asing terdaftar, 7 di lapangan.",
+"src": "https://www.bola.com/indonesia/read/7893940/"
+},
+"id.2": {
+"sq": 3,
+"xi": 3,
+"st": "v",
+"t": "Maksimal 3 pemain asing terdaftar dan dapat bermain bersamaan.",
+"src": "https://bola.kompas.com/read/2026/06/18/22102648/"
+},
+"gb-eng.1": {
+"ng": 17,
+"st": "v",
+"t": "Maksimal 17 pemain di atas 21 tahun yang bukan homegrown.",
+"src": "https://www.vavel.com/en/football/2026/11/22/premier-league/1279841"
+},
+"gb-eng.2": {
+"ng": 17,
+"hx": 4,
+"eq": 1,
+"st": "v",
+"t": "Minimal 8 homegrown terdaftar dan 7 di daftar pertandingan.",
+"src": "https://sports.yahoo.com/articles/efl-rules-homegrown-players-121615300.html"
+},
+"tr.1": {
+"sq": 14,
+"so": 10,
+"ag": 23,
+"st": "v",
+"t": "Maksimal 14 pemain asing: 10 bebas usia, 4 kelahiran 2003 atau sesudahnya.",
+"src": "https://www.haberler.com/spor/resmen-aciklandi-iste-super-ligdeki-yabanci-kurali-19868003-haberi/"
+},
+"sa.1": {
+"sq": 10,
+"so": 8,
+"ag": 21,
+"xi": 8,
+"st": "v",
+"t": "Maksimal 10 pemain asing: 8 bebas usia, 2 di bawah 21 tahun. Maksimal 8 per laga.",
+"src": "https://www.goal.com/en/news/blta9229e442099e00e"
+},
+"jp.1": {
+"xi": 5,
+"st": "v",
+"t": "Pendaftaran bebas, maksimal 5 pemain asing per laga.",
+"src": "https://fortwelve.jp/start/j-league-rules/"
+},
+"jp.2": {
+"xi": 4,
+"st": "v",
+"t": "Pendaftaran bebas, maksimal 4 pemain asing per laga.",
+"src": "https://fortwelve.jp/start/j-league-rules/"
+},
+"kr.1": {
+"xi": 5,
+"st": "v",
+"t": "Pendaftaran bebas, maksimal 5 pemain asing per laga.",
+"src": "https://en.wikipedia.org/wiki/2026_K_League_1"
+},
+"kr.2": {
+"xi": 4,
+"st": "v",
+"t": "Pendaftaran bebas, maksimal 4 pemain asing per laga.",
+"src": "https://www.kleagueunited.com/2025/10/news-k-league-makes-changes-to-foreign.html"
+},
+"br.1": {
+"xi": 9,
+"st": "v",
+"dn": [
+2027,
+8,
+2028,
+7,
+2029,
+6,
+2030,
+5
+],
+"t": "Maksimal 9 pemain asing per laga pada 2026, turun bertahap menjadi 5 pada 2030.",
+"src": "https://valorfinal.com.br/guia/limite-de-estrangeiros-brasileirao"
+},
+"br.2": {
+"xi": 9,
+"st": "v",
+"dn": [
+2027,
+8,
+2028,
+7,
+2029,
+6,
+2030,
+5
+],
+"t": "Maksimal 9 pemain asing per laga pada 2026, turun bertahap menjadi 5 pada 2030.",
+"src": "https://www.cba24n.com.ar"
+},
+"ar.1": {
+"sq": 6,
+"xi": 5,
+"st": "v",
+"t": "Maksimal 6 pemain asing terdaftar, 5 per laga.",
+"src": "https://www.elgrafico.com.ar/articulo/primera-division/96786/"
+},
+"mx.1": {
+"sq": 9,
+"xi": 7,
+"st": "v",
+"t": "Maksimal 9 pemain yang tidak dibina di Meksiko, 7 di lapangan.",
+"src": "https://balonlatino.net/cuantos-extranjeros-permite-liga-mx/"
+},
+"dz.1": {
+"sq": 4,
+"st": "v",
+"t": "Maksimal 4 pemain asing terdaftar.",
+"src": "https://al24news.dz"
+},
+"eg.1": {
+"sq": 5,
+"xi": 5,
+"st": "v",
+"t": "Maksimal 5 pemain asing terdaftar.",
+"src": "https://www.filgoal.com/articles/529575"
+},
+"eg.2": {
+"sq": 3,
+"st": "v",
+"t": "Maksimal 3 pemain asing terdaftar.",
+"src": "https://www.filgoal.com/articles/529575"
+},
+"be.1": {
+"ng": 17,
+"hx": 4,
+"eq": 1,
+"st": "v",
+"t": "Minimal 8 pemain binaan Belgia terdaftar dan 6 di daftar pertandingan.",
+"src": "https://www.insideworldfootball.com/2026/10/26/"
+},
+"us.1": {
+"sq": 8,
+"gf": 1,
+"st": "v",
+"t": "Sekitar 8 slot pemain internasional tiap klub.",
+"src": "https://www.washingtonpost.com/sports/2026/12/05/"
+},
+"es.1": {
+"sq": 5,
+"xi": 3,
+"eu": 1,
+"gf": 1,
+"st": "u",
+"t": "Maksimal 5 pemain non-Uni Eropa terdaftar, 3 per laga.",
+"src": "https://www.goal.com/en/news/1kzy86sp6t2ex1qzhuvygusdwj"
+},
+"fr.1": {
+"sq": 4,
+"eu": 1,
+"gf": 1,
+"st": "u",
+"t": "Maksimal 4 pemain non-Uni Eropa terdaftar.",
+"src": "https://cholismo-lab.pages.dev/en/columns/laliga-non-eu-quota"
+},
+"it.1": {
+"ng": 17,
+"st": "u",
+"t": "Minimal 8 pemain binaan klub atau Italia dalam daftar 25 pemain.",
+"src": "https://analyisport.com/?p=6818"
+},
+"de.1": {
+"ng": 17,
+"st": "u",
+"t": "Klub wajib memiliki sejumlah pemain binaan lokal.",
+"src": "https://analyisport.com/?p=6818"
+},
+"ch.1": {
+"ng": 17,
+"st": "u",
+"t": "Minimal 8 pemain binaan Swiss dalam daftar 25 pemain.",
+"src": "https://diamondlobby.com/football-manager-2022/"
+},
+"au.1": {
+"sq": 5,
+"ex": [
+"nz"
+],
+"gf": 1,
+"st": "u",
+"t": "Maksimal 5 pemain dengan visa kerja.",
+"src": "https://en.m.wikipedia.org/wiki/A-League_Men"
+},
+"KUEFA": {
+"ng": 17,
+"st": "v",
+"t": "Minimal 8 pemain binaan lokal dalam daftar 25 pemain.",
+"src": "https://en.wikipedia.org/wiki/Homegrown_Player_Rule_(UEFA)"
+},
+"KAFC": {
+"st": "u",
+"t": "Tidak ada batas pemain asing sejak 2024/25.",
+"src": "https://matchwire.org/ja/soccer-foreign-player-rule-comparison/"
+},
+"K": {
+"st": "s",
+"t": "Aturan belum terverifikasi, jadi tidak ada batas."
+},
+"FR": {
+"st": "s",
+"t": "Laga persahabatan tidak memakai batas pemain."
+},
+"*": {
+"hx": 3,
+"st": "s",
+"t": "Minimal 3 pemain homegrown di starting XI."
+}
+}
+}
