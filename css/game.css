@@ -139,5 +139,7 @@ input[type=checkbox]{width:1.4rem;height:1.4rem;accent-color:var(--gold);flex:no
 .evl{list-style:none;margin:.3rem 0 0;padding:0 0 0 1rem;border-left:2px solid var(--ln);display:grid;gap:.5rem}.evl li{position:relative}.evl li::before{content:'';position:absolute;left:-1.34rem;top:.42rem;width:.6rem;height:.6rem;border-radius:50%;background:#24406f;border:2px solid #0b1c3c}.evl li.on::before{background:var(--gold)}.evl b,.evl .xs{display:block;font-weight:500}.evl button{text-align:left;cursor:pointer;width:100%}.evl .on b{font-weight:600}.evz{display:flex;align-items:center;justify-content:flex-end;gap:.8rem;margin-top:.9rem;flex-wrap:wrap}
 @container app (max-width:600px){.evo{flex-direction:column;align-items:flex-start;gap:.15rem}.evo>small{text-align:left;max-width:none}}
 @container app (max-width:600px){.evk>.row{grid-template-columns:1fr;gap:.1rem}#main .evs4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.frd{display:grid;gap:.5rem;grid-template-columns:repeat(3,minmax(0,1fr))}.frr{gap:.6rem}.frr .btn{flex:none}
+@container app (max-width:600px){.frd{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 [hidden]{display:none!important}
