@@ -67,7 +67,7 @@ input[type=checkbox]{width:1.4rem;height:1.4rem;accent-color:var(--gold);flex:no
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .nav span{white-space:nowrap}.nav{font-size:1.02rem}
-@container app (max-width:600px){#top{gap:.4rem;padding:0 .5rem}#top>.crest{display:none}#top .btn span{display:none}}
+@container app (max-width:600px){#top{gap:.4rem;padding:0 .5rem}#top .clb svg:not(.crest){display:none}#top .btn span{display:none}}
 .mrow{gap:.45rem}.mrow .gr{line-height:1.12;overflow-wrap:anywhere}@container app (min-width:1020px) and (max-width:1180px){#top .chip{display:none}}
 
 .selx{display:none!important}.selb{display:flex;align-items:center;justify-content:space-between;gap:.5rem;width:100%;min-height:2.75rem;padding:.35rem .8rem;border-radius:.5rem;border:1px solid var(--ln);background:#071429;text-align:left;font-size:1rem;cursor:pointer;min-width:0}.selb:hover{border-color:var(--gold)}.selb>.i{color:var(--gold)}
@@ -106,7 +106,7 @@ input[type=checkbox]{width:1.4rem;height:1.4rem;accent-color:var(--gold);flex:no
 @container app (max-height:539px){.dmn .stat{padding:.5rem .55rem;gap:.45rem}.dmn .stat>.i{font-size:1.3rem}.dmn .stat .big{font-size:1.02rem}.dmn .stats{grid-template-columns:repeat(auto-fit,minmax(8.9rem,1fr));gap:.45rem}}
 
 @container app (min-width:1020px){.dmn .stat .big{font-size:1.12rem}.dmn .stats{grid-template-columns:repeat(auto-fit,minmax(9.4rem,1fr))}.dmn .stat{padding:.55rem .6rem;gap:.5rem}.dmn .stat>.i{font-size:1.4rem}}
-@container app (min-width:601px) and (max-width:760px){#top{gap:.35rem;padding:0 .45rem}#top .chip.hidep,#top>.crest{display:none}#top .ic{width:2.6rem}#top .btn{padding:.35rem .7rem}}
+@container app (min-width:601px) and (max-width:760px){#top{gap:.35rem;padding:0 .45rem}#top .chip.hidep,#top .clb svg:not(.crest){display:none}#top .ic{width:2.6rem}#top .btn{padding:.35rem .7rem}}
 @container app (min-width:1020px){.dgr{grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}}
 
 /* ===== gerbang putar layar dan indikator simpan ===== */
@@ -141,5 +141,10 @@ input[type=checkbox]{width:1.4rem;height:1.4rem;accent-color:var(--gold);flex:no
 @container app (max-width:600px){.evk>.row{grid-template-columns:1fr;gap:.1rem}#main .evs4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .frd{display:grid;gap:.5rem;grid-template-columns:repeat(3,minmax(0,1fr))}.frr{gap:.6rem}.frr .btn{flex:none}
 @container app (max-width:600px){.frd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* logo klub sebagai tombol pindah klub */
+.clb{position:relative;display:flex;align-items:center;gap:.1rem;flex:none;cursor:pointer;min-width:max(2.5rem,36px);min-height:max(2.5rem,36px);justify-content:center;border-radius:.6rem;padding:.1rem .2rem;border:1px solid #b88a2a66;background:#0d2348}.clb:hover{border-color:var(--gold)}.clb .crest{width:1.9rem;height:2.1rem}.clb svg:not(.crest){width:.9rem;height:.9rem;color:var(--gold)}.clb .dot{position:absolute;top:-.15rem;right:-.15rem}
+.crb{flex:none;cursor:pointer;background:none;border:0;padding:0;border-radius:.6rem}.grw .chip{flex:none}.opt.on{border-color:var(--gold);background:#16336a}.opt:disabled{opacity:.5;cursor:not-allowed}
+.swp{z-index:80;display:grid;place-content:center;justify-items:center;gap:.8rem;background:#050d1ff2;animation:swp .9s both}.swp>div{display:flex;align-items:center;gap:1.2rem}.swp>b{font:700 1.7rem var(--hd)}@keyframes swp{0%{opacity:0}22%,72%{opacity:1}100%{opacity:0}}
 
 [hidden]{display:none!important}
